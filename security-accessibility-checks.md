@@ -2,13 +2,16 @@
 
 **Status: passing.** All three checks passed on 2026-12-03 at commit `7303293c13`. Nothing is open. Advisory items below are optional.
 
+> The checkout had uncommitted changes when this ran, so it describes a working tree, not a commit.
+
 | | |
 |---|---|
 | Explorer | pmi |
 | Commit | `7303293c13` on `main` |
 | Date | 2026-12-03 |
 | Pages checked | `about/`, `documents/`, `earlier-documents/`, `search/`, `not-in-this-copy/`, `documents/annual-entomology-report-cameroon-2023-2024/`, `earlier-documents/0011-co-08-cm-zam-q6dc247/`, `fy-2024-ethiopia-mop/` |
-| Served from | http://127.0.0.1:8499/pmi/ |
+| Served from | https://wayback-labs.sf.archive.org/pmi/ |
+| Live site (headers) | https://wayback-labs.sf.archive.org/pmi/ |
 | Standard | WCAG 2.2 Level AA |
 | Security references | OWASP Top 10:2025 and ASVS 5.0.0 |
 | Tools | axe-core 4.14.1, html5lib, ruff, bandit, pip-audit, headless Chromium |
@@ -20,7 +23,7 @@
 | Check | Result | Must fix | Needs review | Advisory |
 |---|---|---:|---:|---:|
 | Code validity | Pass | 0 | 0 | 78 |
-| Code security | Pass | 0 | 0 | 5 |
+| Code security | Pass | 0 | 0 | 14 |
 | Accessibility (WCAG 2.2 AA) | Pass | 0 | 0 | 0 |
 
 ## Standards met
@@ -142,7 +145,7 @@ No open items.
 
 </details>
 
-## Advisory (83)
+## Advisory (92)
 
 Optional. These items never block a pass.
 
@@ -231,5 +234,14 @@ Optional. These items never block a pass.
 | `S-90bf18` | security | Try, Except, Continue detected. | `pmi/fetch.py:319` |  | See https://bandit.readthedocs.io/en/1.9.4/plugins/b112_try_except_continue.html. If the flagged input can never come from outside (say why in the review), clear it. |
 | `S-fdbc5d` | security | Standard pseudo-random generators are not suitable for security/cryptographic purposes. | `tools/sample_checks.py:33` |  | See https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random. If the flagged input can never come from outside (say why in the review), clear it. |
 | `S-65e81c` | security | Standard pseudo-random generators are not suitable for security/cryptographic purposes. | `tools/sample_checks.py:43` |  | See https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random. If the flagged input can never come from outside (say why in the review), clear it. |
+| `S-ddff01` | security | No content-security-policy header | `https://wayback-labs.sf.archive.org/pmi/` | A02:2025 · ASVS V3 | Set it; it limits the damage of any XSS that gets through; a <meta http-equiv> CSP works on static hosts. |
+| `S-fb6e0b` | security | Page contacts a third party: apollo.archive.org | `/pmi/about/` | ASVS V3 | Every visitor's IP address and the page they are on go to this host. Serve the file from the explorer itself (fonts and libraries can be vendored), or keep it and say so in the review. |
+| `S-8fb36e` | security | Page contacts a third party: apollo.archive.org | `/pmi/documents/` | ASVS V3 | Every visitor's IP address and the page they are on go to this host. Serve the file from the explorer itself (fonts and libraries can be vendored), or keep it and say so in the review. |
+| `S-7996ea` | security | Page contacts a third party: apollo.archive.org | `/pmi/earlier-documents/` | ASVS V3 | Every visitor's IP address and the page they are on go to this host. Serve the file from the explorer itself (fonts and libraries can be vendored), or keep it and say so in the review. |
+| `S-2ddc5e` | security | Page contacts a third party: apollo.archive.org | `/pmi/search/` | ASVS V3 | Every visitor's IP address and the page they are on go to this host. Serve the file from the explorer itself (fonts and libraries can be vendored), or keep it and say so in the review. |
+| `S-a8243e` | security | Page contacts a third party: apollo.archive.org | `/pmi/not-in-this-copy/` | ASVS V3 | Every visitor's IP address and the page they are on go to this host. Serve the file from the explorer itself (fonts and libraries can be vendored), or keep it and say so in the review. |
+| `S-12e78b` | security | Page contacts a third party: apollo.archive.org | `/pmi/documents/annual-entomology-report-cameroon-2023-2024/` | ASVS V3 | Every visitor's IP address and the page they are on go to this host. Serve the file from the explorer itself (fonts and libraries can be vendored), or keep it and say so in the review. |
+| `S-6e4130` | security | Page contacts a third party: apollo.archive.org | `/pmi/earlier-documents/0011-co-08-cm-zam-q6dc247/` | ASVS V3 | Every visitor's IP address and the page they are on go to this host. Serve the file from the explorer itself (fonts and libraries can be vendored), or keep it and say so in the review. |
+| `S-cc28ba` | security | Page contacts a third party: apollo.archive.org | `/pmi/fy-2024-ethiopia-mop/` | ASVS V3 | Every visitor's IP address and the page they are on go to this host. Serve the file from the explorer itself (fonts and libraries can be vendored), or keep it and say so in the review. |
 
 <!-- explorer-checks:state {"passing": true, "date": "2026-12-03", "commit": "7303293c13dbb091d993bacc6f49434168497a35", "open": [], "titles": {}} -->

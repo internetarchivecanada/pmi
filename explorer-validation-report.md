@@ -1,6 +1,6 @@
 # Explorer validation report: PMI.gov, Rebuilt
 
-- Explorer: PMI.gov, Rebuilt (a rebuild of pmi.gov from Wayback Machine copies). Preview served from the studio and viewed at http://127.0.0.1:8499/pmi/; not deployed yet.
+- Explorer: PMI.gov, Rebuilt (a rebuild of pmi.gov from Wayback Machine copies). Live at https://wayback-labs.sf.archive.org/pmi/ (checked there, headers included, December 3, 2026).
 - Repository: ~/tmp/pmi (local, no GitHub repository yet). Checked at a scratch copy of it, commit `7303293` there.
 - Date: December 3, 2026. Tools: explorer-checks skill 2026.11.30.1 (axe-core 4.14.1, html5lib, ruff, bandit, pip-audit, headless Chromium).
 - Pages checked: the pages written for this copy: About, Documents, Earlier documents, Not in this copy, Search, one document page, one earlier-document page, one library-address page. **Pages copied from pmi.gov were not part of the pass** (see below).
@@ -39,7 +39,7 @@ A run on a copied story page and the home and Angola pages found problems that a
 
 ## Could not check
 
-- Response headers (content type options, content security policy, HTTPS): they come from the studio's web server and could not be tested before deploy. Re-run with `--live-url` after deploy.
+- Content-Security-Policy: the studio's web server sends none (advisory, studio-wide). HSTS and content-type options are present.
 - The 404 page, because the checker treats a 404 answer as a failed request.
 
 ## Not decided, for the owner
