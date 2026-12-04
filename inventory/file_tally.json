@@ -1,0 +1,144 @@
+{
+ "main": {
+  "1 first site | office/zip | whole": 6,
+  "1 first site | pdf | whole": 681,
+  "1 first site | pdf | no answer -> no whole copy found": 9,
+  "1 first site | pdf | no answer": 7,
+  "2 second site | office/zip | whole": 14,
+  "2 second site | pdf | whole": 2149,
+  "2 second site | pdf | cut at 1 MiB -> whole copy found": 2,
+  "2 second site | pdf | not played back -> whole copy found": 8,
+  "3 third site | office/zip | whole": 24,
+  "3 third site | office/zip | not played back -> no whole copy found": 4,
+  "3 third site | pdf | whole": 1204
+ },
+ "storage": {
+  "only on storage host | whole": 503,
+  "only on storage host | not played back": 1,
+  "also on www | whole": 933,
+  "also on www | not played back": 3,
+  "also on www | cut at 1 MiB": 1
+ },
+ "left": [
+  [
+   "1 first site",
+   "no answer",
+   "20080908113404",
+   "http://pmi.gov/resources/pmi_annual_report08.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080828132056",
+   "http://www.pmi.gov/countries/ghana_tables-fy08.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080828132620",
+   "http://www.pmi.gov/countries/malawi_mop-fy07.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080828133618",
+   "http://www.pmi.gov/countries/rwanda_tables-fy08.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080827183401",
+   "http://www.pmi.gov/countries/senegal_mop-fy08.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080827183446",
+   "http://www.pmi.gov/countries/senegal_tables-fy08.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080828131335",
+   "http://www.pmi.gov/countries/tanzania_tables-fy08.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080828133027",
+   "http://www.pmi.gov/countries/uganda_tables-fy08.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080705214842",
+   "http://www.pmi.gov/funding/deliver2-iqc.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080705214906",
+   "http://www.pmi.gov/funding/ivm_contract.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080705214850",
+   "http://www.pmi.gov/funding/ivm_modifications.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080827182614",
+   "http://www.pmi.gov/funding/usaid-afr_fy04_summary.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080828134756",
+   "http://www.pmi.gov/funding/usaid-ane_fy04_summary.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20081118013914",
+   "http://www.pmi.gov/news/docs/pea_annex-d.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080828134003",
+   "http://www.pmi.gov/resources/communication_social_mobilization_guidelines.pdf"
+  ],
+  [
+   "1 first site",
+   "no answer",
+   "20080705214738",
+   "http://www.pmi.gov/resources/executive_summary_second_annualreport.pdf"
+  ],
+  [
+   "3 third site",
+   "not played back",
+   "20241205123533",
+   "https://www.pmi.gov/wp-content/uploads/2022/09/PMI-Press-Release-Template-for-New-Award.docx"
+  ],
+  [
+   "3 third site",
+   "not played back",
+   "20241129130859",
+   "https://www.pmi.gov/wp-content/uploads/2022/09/PMI-Story-Template-2.docx"
+  ],
+  [
+   "3 third site",
+   "not played back",
+   "20241130172320",
+   "https://www.pmi.gov/wp-content/uploads/2022/09/PMI-story-or-video-pitch-template.docx"
+  ],
+  [
+   "3 third site",
+   "not played back",
+   "20241129183220",
+   "https://www.pmi.gov/wp-content/uploads/2022/09/Peer-Reviewed-Publication-SOP-2.docx"
+  ]
+ ]
+}

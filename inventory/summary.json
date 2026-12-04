@@ -1,0 +1,25 @@
+{
+ "captures": 366066,
+ "addresses": 39905,
+ "chosen": 22382,
+ "kinds": {
+  "page": 5500,
+  "json": 348,
+  "pdf": 4552,
+  "css": 343,
+  "font": 51,
+  "image": 10170,
+  "js": 1030,
+  "other:unk": 5,
+  "other:application/x-shockwave-flash": 11,
+  "xml": 312,
+  "office/zip": 50,
+  "other:text/plain": 2,
+  "media": 8
+ },
+ "first": "20060304164842",
+ "last": "20260406144310",
+ "cutoff": "20250131193707",
+ "only_after": 4147,
+ "never_ok": 13376
+}

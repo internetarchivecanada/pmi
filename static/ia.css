@@ -1,0 +1,57 @@
+/* Styles for the parts this rebuild adds: the banner above captured pages, the header, footer and body of the pages we write.
+   Every rule starts with an id or a class used only by this rebuild, and the first rules roll back whatever a captured page's own
+   style sheet says about links, lists and tables, so these parts look the same everywhere. */
+#ia-banner,#ia-banner *,#ia-footer,#ia-footer *{all:revert;box-sizing:border-box}
+#ia-banner{display:flex;align-items:center;gap:12px;position:relative;z-index:99999;margin:0;padding:8px 16px;background:#1d1f24;color:#eceef2;
+  border-bottom:4px solid #ba0c2f;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:left}
+#ia-banner p{margin:0;max-width:1180px}
+#ia-banner a{color:#9cc3ff;text-decoration:underline}
+#ia-banner a:focus-visible,#ia-footer a:focus-visible,#ia-head a:focus-visible{outline:3px solid #ffd54a!important;outline-offset:2px!important}
+#ia-banner b{color:#fff}
+#ia-banner .ia-logo,#ia-head .ia-logo{display:inline-block;flex:none;line-height:0}
+#ia-banner .ia-logo img,#ia-head .ia-logo img{display:block;width:36px;height:36px;max-width:none}
+#ia-footer{display:block;clear:both;margin:0;padding:18px 16px 28px;background:#1d1f24;color:#eceef2;font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:left;border-top:4px solid #ba0c2f}
+#ia-footer p{margin:0 auto 8px;max-width:960px}
+#ia-footer a{color:#9cc3ff;text-decoration:underline}
+
+/* the pages we write */
+body.ia-own,body.ia-own *{box-sizing:border-box}
+#ia-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:10px 16px;background:#1d1f24;color:#eceef2;border-bottom:4px solid #ba0c2f;font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+#ia-head .ia-name{display:flex;flex-direction:column;flex:1 1 280px}
+#ia-head .ia-name a{color:#fff;font-size:22px;font-weight:700;text-decoration:none}
+#ia-head .ia-name span{color:#c9ced8;font-size:14px}
+#ia-head nav{display:flex;flex-wrap:wrap;gap:4px 16px}
+#ia-head nav a{color:#9cc3ff;padding:6px 0;text-decoration:underline}
+#ia-head nav a[aria-current]{color:#fff;font-weight:700}
+#ia-head a:focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
+body.ia-own{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1c1e22;background:#fff}
+body.ia-own main{max-width:1000px;margin:0 auto;padding:24px 16px 48px}
+body.ia-own h1{font-size:32px;line-height:1.2;margin:0 0 12px;color:#0b3d5c}
+body.ia-own h2{font-size:24px;line-height:1.3;margin:32px 0 8px;color:#0b3d5c}
+body.ia-own h3{font-size:19px;margin:20px 0 6px}
+body.ia-own a{color:#0a5a96}
+body.ia-own a:focus-visible,body.ia-own input:focus-visible,body.ia-own select:focus-visible,body.ia-own button:focus-visible{outline:3px solid #0a5a96;outline-offset:2px}
+body.ia-own .lead{font-size:19px}
+body.ia-own table{border-collapse:collapse;width:100%;font-size:15.5px}
+body.ia-own caption{text-align:left;font-weight:700;padding:6px 0}
+body.ia-own th,body.ia-own td{text-align:left;vertical-align:top;padding:7px 10px;border-bottom:1px solid #d5d9e0}
+body.ia-own th{background:#eef2f6}
+body.ia-own .meta{color:#4a5160;font-size:15px}
+body.ia-own .filters{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin:12px 0 16px}
+body.ia-own label{display:block;font-weight:600;font-size:15px}
+body.ia-own input[type=search],body.ia-own select{font:inherit;padding:7px 9px;border:1px solid #6b7384;border-radius:4px;min-width:240px;background:#fff;color:#1c1e22}
+body.ia-own .note{background:#f6f1e7;border-left:4px solid #a8431c;padding:10px 14px;margin:16px 0}
+body.ia-own dl.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px}
+body.ia-own dl.facts dt{font-weight:700}
+body.ia-own dl.facts dd{margin:0}
+body.ia-own .open{display:inline-block;margin:10px 0;padding:10px 18px;background:#0a5a96;color:#fff;border-radius:4px;text-decoration:none;font-weight:700}
+body.ia-own .open:hover{background:#08487a}
+body.ia-own .tablewrap{overflow-x:auto;max-width:100%}
+body.ia-own .tablewrap:focus-visible{outline:3px solid #0a5a96;outline-offset:2px}
+body.ia-own label.sq{display:block;margin:12px 0 4px}
+body.ia-own .small{font-size:14px;color:#4a5160}
+body.ia-own [hidden]{display:none!important}
+@media (max-width:640px){body.ia-own table{font-size:14.5px}body.ia-own dl.facts{grid-template-columns:1fr}#ia-banner{align-items:flex-start}}
+
+.ia-note{margin:12px 0;padding:10px 14px;background:#f6f1e7;border-left:4px solid #a8431c;color:#1c1e22;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.ia-note a{color:#0a5a96;text-decoration:underline}

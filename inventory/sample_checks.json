@@ -1,0 +1,1026 @@
+{
+ "redirects": [
+  {
+   "ts": "20241129152030",
+   "url": "https://www.pmi.gov/fy-2024-ethiopia-mop-funding-tables/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2024/04/FY-2024-Ethiopia-MOP-Funding-Tables.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20250113165615",
+   "url": "https://www.pmi.gov/malawi_mop_fy12/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/malawi_mop_fy12.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241129062705",
+   "url": "https://www.pmi.gov/fy-2024-niger-mop-funding-tables-2/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2024/07/FY-2024-Niger-MOP-Funding-Tables.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20250119155421",
+   "url": "https://www.pmi.gov/fy-2024-ethiopia-mop/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2024/04/FY-2024-Ethiopia-MOP.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20220803114555",
+   "url": "https://www.pmi.gov/integrated-data-analytics-visualization-guide/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2022/07/Integrated-Data-Analytics-Visualization-Guide.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241213074834",
+   "url": "https://www.pmi.gov/mozambique-end-of-spray-report-2016-indoor-residual-spraying-irs-2-task-order-six-africa-irs-airs-project/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/mozambique-end-of-spray-report-2016-indoor-residual-spraying-irs-2-task-order-six-africa-irs-airs-project.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241229001739",
+   "url": "https://www.pmi.gov/fy-2015-zimbabwe-revised-funding-table/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/fy-2015-zimbabwe-revised-funding-table.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20250119030637",
+   "url": "https://www.pmi.gov/fy-2015-rwanda-revised-funding-table/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/fy-2015-rwanda-revised-funding-table.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20220803112420",
+   "url": "https://www.pmi.gov/irs-supplemental-environmental-assessment-2017-2021-nationwide-pyrethroids-carbamates-organophosphates-and-chlorfenapyr/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2021/03/irs-supplemental-environmental-assessment-2017-2021-nationwide-pyrethroids-carbamates-organophosphates-and-chlorfenapyr-1.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20240618001649",
+   "url": "https://www.pmi.gov/fy-2024-thailand_lao-pdr-regional-mop/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2023/12/FY-2024-Thailand_Lao-PDR-Regional-MOP.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241129053404",
+   "url": "https://www.pmi.gov/pmi_annual_report08/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/pmi_annual_report08.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20220803113546",
+   "url": "https://www.pmi.gov/pmi-irs-cost-analysis_1-3-2014_final-3/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2021/03/pmi-irs-cost-analysis_1-3-2014_final-5.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241203133648",
+   "url": "https://www.pmi.gov/fy-2015-tanzania-revised-funding-table/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/fy-2015-tanzania-revised-funding-table.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241204122345",
+   "url": "https://www.pmi.gov/end-of-spray-report-malawi-2020/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/08/End-of-Spray-Report-Malawi-2020.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241128175130",
+   "url": "https://www.pmi.gov/fy-2024-cameroon-mop-1/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2024/04/FY-2024-Cameroon-MOP-1.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20240615024419",
+   "url": "https://www.pmi.gov/fy-2020-malawi-mop-funding-tables_2023-08-23/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2023/11/FY-2020-Malawi-MOP-Funding-Tables_2023-08-23.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241129002009",
+   "url": "https://www.pmi.gov/entomological-monitoring-report-zambia-2023/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2024/07/Entomological-Monitoring-Report-Zambia-2023.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241129041734",
+   "url": "https://www.pmi.gov/end-of-spray-report-ghana-2023/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2023/08/End-of-Spray-Report-Ghana-2023.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241129174621",
+   "url": "https://www.pmi.gov/liberia_tables-fy13/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/liberia_tables-fy13.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20220803101251",
+   "url": "https://www.pmi.gov/uganda_mop_fy14_revised/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2021/03/uganda_mop_fy14_revised.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20250114172702",
+   "url": "https://www.pmi.gov/pmi_execsum13_french/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/pmi_execsum13_french.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241204110445",
+   "url": "https://www.pmi.gov/benin-2016-entomological-monitoring-final-report/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/benin-2016-entomological-monitoring-final-report.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241130022227",
+   "url": "https://www.pmi.gov/mozambique_tables-fy12/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/mozambique_tables-fy12.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241130103927",
+   "url": "https://www.pmi.gov/fy-2022-zimbabwe-mop/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2022/01/FY-2022-Zimbabwe-MOP.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20240612004155",
+   "url": "https://www.pmi.gov/fy-2024-ghana-mop/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2023/12/FY-2024-Ghana-MOP.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20250117110646",
+   "url": "https://www.pmi.gov/rwanda_tables-fy12/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/rwanda_tables-fy12.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241129042004",
+   "url": "https://www.pmi.gov/pmi-ninth-annual-report-congress/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/pmi-ninth-annual-report-congress.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20250116042309",
+   "url": "https://www.pmi.gov/rwanda_mop-fy11/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/rwanda_mop-fy11.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20220803114411",
+   "url": "https://www.pmi.gov/evaluation-of-the-impact-of-malaria-interventions-on-mortality-in-children-in-ethiopia-annexes-3/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2021/03/evaluation-of-the-impact-of-malaria-interventions-on-mortality-in-children-in-ethiopia-annexes-3.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241202003520",
+   "url": "https://www.pmi.gov/pmi-vectorlink-madagascar-2018-end-of-spray-report/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/pmi-vectorlink-madagascar-2018-end-of-spray-report.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20220803114524",
+   "url": "https://www.pmi.gov/africa-indoor-residual-spraying-project-mid-term-evaluation-august-2016-4/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2021/03/africa-indoor-residual-spraying-project-mid-term-evaluation-august-2016-4.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241220014358",
+   "url": "https://www.pmi.gov/liberia-2015-entomological-monitoring-final-report/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/liberia-2015-entomological-monitoring-final-report.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241203223215",
+   "url": "https://www.pmi.gov/cameroon_2018_2022-1-20/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2022/02/Cameroon_2018_2022-1-20.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20220803111347",
+   "url": "https://www.pmi.gov/burkina-faso-supplemental-environmental-assessment-for-nationwide-irs-2018-2022/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2021/03/burkina-faso-supplemental-environmental-assessment-for-nationwide-irs-2018-2022.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241130075825",
+   "url": "https://www.pmi.gov/angola_mop_fy13/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/angola_mop_fy13.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241128090100",
+   "url": "https://www.pmi.gov/fy-2016-angola-malaria-operational-plan/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/fy-2016-angola-malaria-operational-plan.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241201182718",
+   "url": "https://www.pmi.gov/fy-2018-dr-congo-mop-funding-tables/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/12/FY-2018-DR-Congo-MOP-Funding-Tables.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241130101247",
+   "url": "https://www.pmi.gov/nigeria-2018-entomological-monitoring-final-report-2/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/nigeria-2018-entomological-monitoring-final-report-1.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241128233334",
+   "url": "https://www.pmi.gov/angola-5/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/01/angola.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241203222929",
+   "url": "https://www.pmi.gov/fy-2024-mozambique-mop-funding-tables-1/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2024/04/FY-2024-Mozambique-MOP-Funding-Tables-1.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20220803073256",
+   "url": "https://www.pmi.gov/fy-2021-cameroon-mop-funding-tables-1/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2022/06/FY-2021-Cameroon-MOP-Funding-Tables-1.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241204082625",
+   "url": "https://www.pmi.gov/fy-2024-burkina-faso-mop-funding-tables/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2024/04/FY-2024-Burkina-Faso-MOP-Funding-Tables.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241130065517",
+   "url": "https://www.pmi.gov/mozambique_mop-fy09/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/mozambique_mop-fy09.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241130100622",
+   "url": "https://www.pmi.gov/fy-2016-greater-mekong-subregion-malaria-operational-plan/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/fy-2016-greater-mekong-subregion-malaria-operational-plan.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241220014350",
+   "url": "https://www.pmi.gov/kenya-2017-entomological-monitoring-final-report/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/kenya-2017-entomological-monitoring-final-report.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241223115026",
+   "url": "https://www.pmi.gov/fy-2017-zimbabwe-malaria-operational-plan/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/fy-2017-zimbabwe-malaria-operational-plan.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20220126070022",
+   "url": "https://www.pmi.gov/protecting-ugan-",
+   "status": 301,
+   "target": "https://www.pmi.gov/protecting-ugandans-from-malaria-universal-itn-coverage-campaign/",
+   "why": "",
+   "ext": "",
+   "held": true,
+   "held_kind": "page"
+  },
+  {
+   "ts": "20241130102740",
+   "url": "https://www.pmi.gov/fy-2020-cote-d-39-ivoire-malaria-operational-plan/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/fy-2020-cote-d-39-ivoire-malaria-operational-plan.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241129234440",
+   "url": "https://www.pmi.gov/ghana_mop_fy14_revised/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/ghana_mop_fy14_revised.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241129173210",
+   "url": "https://www.pmi.gov/2017-pmi-eleventh-annual-executive-summary/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/2017-pmi-eleventh-annual-executive-summary.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241129194352",
+   "url": "https://www.pmi.gov/senegal_mop-fy10/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/senegal_mop-fy10.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241218183013",
+   "url": "https://www.pmi.gov/durability_bmcid/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/durability_bmcid.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20240612005156",
+   "url": "https://www.pmi.gov/fy-2024-kenya-mop-funding-tables/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2023/12/FY-2024-Kenya-MOP-Funding-Tables.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20220803111514",
+   "url": "https://www.pmi.gov/sea_addendum_chlorfenapyr_nigeria-2/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2021/03/sea_addendum_chlorfenapyr_nigeria-1.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241130110053",
+   "url": "https://www.pmi.gov/fy-2019-nigeria-malaria-operational-plan/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/03/fy-2019-nigeria-malaria-operational-plan.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20241128162442",
+   "url": "https://www.pmi.gov/fy-2023-cambodia-mop-funding-tables-2/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2024/09/FY-2023-Cambodia-MOP-Funding-Tables.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20220803112404",
+   "url": "https://www.pmi.gov/madasgascar-2013-sea/",
+   "status": 301,
+   "target": "https://d1u4sg1s9ptc4z.cloudfront.net/uploads/2021/03/madasgascar-2013-sea-1.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": false,
+   "held_kind": null
+  },
+  {
+   "ts": "20241225000320",
+   "url": "https://www.pmi.gov/durability-monitoring-report-madagascar-2021/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2022/07/Durability-Monitoring-Report-Madagascar-2021.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  },
+  {
+   "ts": "20240523082409",
+   "url": "https://www.pmi.gov/video/",
+   "status": 301,
+   "target": "https://www.pmi.gov/video-addressing-the-threat-of-anopheles-stephensi/",
+   "why": "",
+   "ext": "",
+   "held": true,
+   "held_kind": "page"
+  },
+  {
+   "ts": "20241130041044",
+   "url": "https://www.pmi.gov/fy-2018-senegal-mop-funding-tables/",
+   "status": 301,
+   "target": "https://www.pmi.gov/wp-content/uploads/2021/11/FY-2018-Senegal-MOP-Funding-Tables.pdf",
+   "why": "",
+   "ext": ".pdf",
+   "held": true,
+   "held_kind": "pdf"
+  }
+ ],
+ "pages": [
+  {
+   "ts": "20220618151319",
+   "url": "https://www.pmi.gov/news-events-old-page/page/89/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241127211102",
+   "url": "https://www.pmi.gov/latest-country-profiles-now-available-2/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250119131203",
+   "url": "https://www.pmi.gov/tag/zambia/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220803151351",
+   "url": "https://www.pmi.gov/news-events-old-page/page/4/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250119143611",
+   "url": "https://www.pmi.gov/ar18/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220803204108",
+   "url": "https://www.pmi.gov/author/pmi/page/65/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250119135235",
+   "url": "https://www.pmi.gov/video-helping-chisenga-island-fight-malaria-carrying-mosquitoes/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220803151100",
+   "url": "https://www.pmi.gov/category/news/page/4/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241127204732",
+   "url": "https://www.pmi.gov/reps-crenshaw-meeks-congratulate-nobel-prize-scientists/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220803210119",
+   "url": "https://www.pmi.gov/category/news/page/32/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220618142319",
+   "url": "https://www.pmi.gov/news-events-old-page/page/43/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250116112511",
+   "url": "https://www.pmi.gov/providing-a-helping-hand-to-remote-villages-in-burma-mobile-malaria-teams-2/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220803203742",
+   "url": "https://www.pmi.gov/author/pmi/page/59/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241127204724",
+   "url": "https://www.pmi.gov/admiral-ziemers-farewell-message/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250101225208",
+   "url": "https://www.pmi.gov/1243-2/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250102125355",
+   "url": "https://www.pmi.gov/in-zambia-more-methods-mean-more-impact/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241209092929",
+   "url": "https://www.pmi.gov/in-a-malaria-hot-spot-resistance-to-a-key-drug/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220803200402",
+   "url": "https://www.pmi.gov/author/pmi/page/32/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250119140604",
+   "url": "https://www.pmi.gov/tag/greater-mekong-subregion/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241218041203",
+   "url": "https://www.pmi.gov/press-release-world-malaria-report-2016-released-today/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250111145432",
+   "url": "https://www.pmi.gov/religious-leaders-noisy-about-malaria-in-mozambique/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241127202908",
+   "url": "https://www.pmi.gov/shedrack-maritim-awarded-spear-of-heroism-for-fighting-malaria/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20240927025256",
+   "url": "https://www.pmi.gov/author/sgisler/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241128064701",
+   "url": "https://www.pmi.gov/warriors-steph-curry-promotes-anti-malaria-program-at-white-house/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241209094337",
+   "url": "https://www.pmi.gov/how-a-simple-memo-protected-mothers-and-children-from-malaria/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241204144800",
+   "url": "https://www.pmi.gov/new-initiative-to-boost-malaria-control-and-combat-insecticide-resistance/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241203233144",
+   "url": "https://www.pmi.gov/pmi-airs-project-donates-personal-protective-equipment-to-farmers-safeguarding-them-from-exposure-to-pesticides/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241221070851",
+   "url": "https://www.pmi.gov/building-local-leader-capacity-to-scale-up-malaria-prevention-in-remote-areas/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220618150505",
+   "url": "https://www.pmi.gov/news-events-old-page/page/81/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250101223559",
+   "url": "https://www.pmi.gov/peace-corps-service-in-senegal-prepared-volunteers-for-malaria-career/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241127203043",
+   "url": "https://www.pmi.gov/adding-vaccines-to-intensify-the-assault-on-malaria/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250119121445",
+   "url": "https://www.pmi.gov/rwanda-expands-irs-to-refugee-camp/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220803210404",
+   "url": "https://www.pmi.gov/category/stories-from-the-field/page/22/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241127222629",
+   "url": "https://www.pmi.gov/combating-malaria-optimism-grows-as-target-is-in-sight/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250110164129",
+   "url": "https://www.pmi.gov/malaria-prevalence-rate-declines-in-taita-taveta-kenya/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241129232342",
+   "url": "https://www.pmi.gov/category/news/page/2/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241203231605",
+   "url": "https://www.pmi.gov/a-smarter-way-to-spray/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220803203003",
+   "url": "https://www.pmi.gov/author/pmi/page/46/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241130022836",
+   "url": "https://www.pmi.gov/tag/entomological-monitoring/page/2/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250102150801",
+   "url": "https://www.pmi.gov/tag/mozambique/page/2/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241209112208",
+   "url": "https://www.pmi.gov/free-mosquito-nets-draw-women-to-health-facilities/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250101224521",
+   "url": "https://www.pmi.gov/using-behavioral-data-to-craft-malaria-prevention-strategies-in-cote-divoire/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241230052145",
+   "url": "https://www.pmi.gov/good-data-promotes-better-health-outcomes-building-guineas-information-management-system/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220803194313",
+   "url": "https://www.pmi.gov/tag/article/page/7/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241130154143",
+   "url": "https://www.pmi.gov/tag/unicef/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241203230159",
+   "url": "https://www.pmi.gov/have-pit-will-travel/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250119131357",
+   "url": "https://www.pmi.gov/cdc-poised-to-answer-president-obamas-call-to-end-malaria/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241209101244",
+   "url": "https://www.pmi.gov/seven-african-countries-lead-the-continent-in-malaria-control/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250114192214",
+   "url": "https://www.pmi.gov/protecting-refugees-from-malaria-in-rwanda/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220803142150",
+   "url": "https://www.pmi.gov/category/stories-from-the-field/page/2/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241128062516",
+   "url": "https://www.pmi.gov/rear-admiral-tim-ziemer-welcomes-dr-kenneth-staley/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250119133457",
+   "url": "https://www.pmi.gov/sierra-leones-first-vector-borne-disease-insectary-and-laboratory/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250119142220",
+   "url": "https://www.pmi.gov/in-sotu-obama-signals-commitment-to-defeat-malaria/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250131174216",
+   "url": "https://www.pmi.gov/",
+   "status": 302,
+   "to": "20250131193707",
+   "why": "found capture at 20250131193707"
+  },
+  {
+   "ts": "20250104165543",
+   "url": "https://www.pmi.gov/what-we-do/social-behavior/page/3/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20220618145052",
+   "url": "https://www.pmi.gov/news-events-old-page/page/68/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241203232836",
+   "url": "https://www.pmi.gov/africa-indoor-residual-spraying-program-website-now-live/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241209094058",
+   "url": "https://www.pmi.gov/in-madagascar-a-community-compensates-a-health-volunteer/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20241203230432",
+   "url": "https://www.pmi.gov/global-response-to-malaria-at-crossroads/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  },
+  {
+   "ts": "20250119141110",
+   "url": "https://www.pmi.gov/ready-to-serve-preventing-malaria-and-saving-lives-in-the-drc/",
+   "status": 200,
+   "to": "",
+   "why": ""
+  }
+ ]
+}
